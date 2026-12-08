@@ -1,0 +1,7 @@
+# Dependencies for Food Delivery Time Prediction
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
